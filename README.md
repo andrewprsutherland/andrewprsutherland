@@ -2,7 +2,7 @@
 
 **Biomedical Scientist & Applied AI Systems Builder** · Founder, [Syntropy Labs](https://github.com/syntropylabs-au) · Melbourne, Australia
 
-PhD-trained biomedical scientist (immunology, monoclonal antibody characterization, experimental design) building deterministic, evidence-grounded AI workflows for life sciences, scientific evaluation, and structured decision-making.
+PhD-trained biomedical scientist (immunology, translational biomedical research, experimental design) building deterministic, evidence-grounded AI workflows for life sciences, scientific evaluation, and structured decision-making.
 
 ### Focus Areas
 - **Scientific AI Evaluation & Grounding:** Verbatim claim-to-evidence verification, rubric-driven manuscript/grant/ethics review harnesses, and explicit uncertainty reporting (`MU`).
