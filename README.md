@@ -10,5 +10,5 @@ PhD-trained biomedical scientist (immunology, translational biomedical research,
 - **Deterministic Knowledge Systems:** Hybrid SQLite FTS5 + local embedding retrieval, anti-bloat distillation pipelines, and auditable agent orchestration.
 
 ### Organization & Open-Core Work
-- **[Syntropy Labs](https://github.com/syntropylabs-au)** ([syntropylabs.com.au](https://syntropylabs.com.au)) — Open-core scientific evaluation harnesses and evidence-grounded AI systems.
-- *Upcoming flagship open-core release:* `sci-rubric-eval` (rubric-driven biomedical & evidence-grounded review engine).
+- **[Syntropy Labs](https://github.com/syntropylabs-au)** ([syntropylabs.com.au](https://syntropylabs.com.au)) — Open-core scientific evaluation harnesses and evidence-grounded AI systems ([syntropylabs-site](https://github.com/syntropylabs-au/syntropylabs-site)).
+- **[`syntropy-eval`](https://github.com/syntropylabs-au/syntropy-eval)** — Flagship open-core evidence-grounded rubric evaluation and `MU` claim-verification engine (biomedical peer review, journal club, public-policy receipts).
