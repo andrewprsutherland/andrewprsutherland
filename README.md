@@ -1,6 +1,6 @@
 # Andrew Sutherland, PhD
 
-**Biomedical Scientist & Applied AI Systems Builder** · Founder, [Syntropy Labs](https://github.com/syntropylabs-au) · Melbourne, Australia
+**Biomedical Scientist & Applied AI Systems Builder** · Creator of [`syntropy-eval`](https://github.com/syntropylabs-au/syntropy-eval) · Melbourne, Australia
 
 PhD-trained biomedical scientist (immunology, translational biomedical research, experimental design) building deterministic, evidence-grounded AI workflows for life sciences, scientific evaluation, and structured decision-making.
 
@@ -9,6 +9,6 @@ PhD-trained biomedical scientist (immunology, translational biomedical research,
 - **Applied Bio-AI & Computational Immunology:** Reproducible Python workflows bridging biomedical literature, assay/experimental rigor, and foundation models.
 - **Deterministic Knowledge Systems:** Hybrid SQLite FTS5 + local embedding retrieval, anti-bloat distillation pipelines, and auditable agent orchestration.
 
-### Organization & Open-Core Work
-- **[Syntropy Labs](https://github.com/syntropylabs-au)** ([syntropylabs.com.au](https://syntropylabs.com.au)) — Open-core scientific evaluation harnesses and evidence-grounded AI systems ([syntropylabs-site](https://github.com/syntropylabs-au/syntropylabs-site)).
-- **[`syntropy-eval`](https://github.com/syntropylabs-au/syntropy-eval)** — Flagship open-core evidence-grounded rubric evaluation and `MU` claim-verification engine (biomedical peer review, journal club, public-policy receipts).
+### Selected Open-Source Work
+- **[`syntropy-eval`](https://github.com/syntropylabs-au/syntropy-eval)** (`Apache-2.0`) — Evidence-grounded rubric evaluation and `MU` claim-verification engine (biomedical peer review, journal club appraisal, and public-policy claim receipts).
+- **[Syntropy Labs](https://github.com/syntropylabs-au)** ([syntropylabs.com.au](https://syntropylabs.com.au)) — Personal open-source research and tooling studio hosting public evaluation frameworks.
